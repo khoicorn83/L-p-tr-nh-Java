@@ -45,7 +45,7 @@ public abstract class But implements IAction{
         public void nhapHang(){
             System.out.print("Nhap so luong hang nhap: ");
             int so_luong_them = Integer.parseInt(sc.nextLine());
-            if(so_luong_them > 0) setSoLuongTon(so_luong_them);
+            if(so_luong_them > 0) setSoLuongTon(so_luong_them + soLuongTon);
             else System.out.println("Loi! So luong phai > 0!");
         }
 

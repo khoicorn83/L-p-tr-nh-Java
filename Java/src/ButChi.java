@@ -10,4 +10,20 @@ public class ButChi extends But {
         this.coTheThayNgoi = COTHETHAYNGOI;
         this.loaiChi = LOAICHI;
     }
+
+    public void gotBut(){
+        if(!coTheThayNgoi){
+            System.out.println("Da got but!");
+        } else {
+            System.out.println("Khong the got but!");
+        }
+    }
+
+    public void thayNgoiChi(){
+        if(coTheThayNgoi){
+            System.out.println("Da thay ngoi chi!");
+        } else {
+            System.out.println("Khong the thay ngoi chi!");
+        }
+    }
 }

@@ -10,4 +10,20 @@ public class ButMuc extends But{
         this.coTheThayRuot = COTHETHAYRUOT;
         this.loaiDauBi = LOAIDAUBI;
     }
+    
+    public void thayRuotMuc(){
+        if(coTheThayRuot){
+            System.out.println("Da thay ruot muc!");
+        } else {
+            System.out.println("Khong the thay ruot muc!");
+        }
+    }
+    
+    public void bomMuc(){
+        if(!coTheThayRuot){
+            System.out.println("Da bom muc!");
+        } else {
+            System.out.println("Khong the bom muc!");
+        }
+    }
 }
